@@ -25,9 +25,9 @@
     "@nestjs/core": "^11.2.10",
     "@nestjs/platform-express": "^11.2.10",
     "@nestjs/swagger": "^11.4.8",
-    "@nestjs/throttler": "^6.7.1",
+    "@nestjs/throttler": "^6.8.0",
     "class-transformer": "^0.5.1",
-    "class-validator": "^0.14.2",
+    "class-validator": "^0.15.1",
     "helmet": "^8.1.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2"
@@ -35,7 +35,7 @@
   "devDependencies": {
     "@eslint/js": "^9.39.0",
     "@nestjs/testing": "^11.2.10",
-    "@types/aws-lambda": "^8.10.152",
+    "@types/aws-lambda": "^8.10.165",
     "@types/express": "^5.0.3",
     "@types/jest": "^30.0.0",
     "@types/node": "^22.18.0",
@@ -48,7 +48,7 @@
     "ts-jest": "^29.4.5",
     "ts-node": "^10.9.2",
     "typescript": "~5.9.3",
-    "typescript-eslint": "^8.46.0"
+    "typescript-eslint": "^8.75.0"
   },
   "jest": {
     "moduleFileExtensions": ["js", "json", "ts"],
